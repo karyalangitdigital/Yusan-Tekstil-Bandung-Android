@@ -1,9 +1,10 @@
-Rilis publik pertama APK Yusan Tekstil Bandung (versi 1.1.6+6).
+Rilis APK Yusan Tekstil Bandung (versi 1.1.7+7).
 
 Perubahan utama:
-- APK ditandatangani release key resmi.
-- Asisten AI memahami seluruh isi aplikasi (FAQ, kontak, menu, dokumen hukum, kalkulator kain, katalog).
-- Tamu dapat melacak pesanan dengan kode + nomor WhatsApp penerima.
-- Tab Transaksi selalu tersinkron: daftar dimuat ulang saat tab dibuka kembali, rincian memuat status terbaru, Riwayat/Lacak Pengiriman memaksa refresh.
-- Status REFUNDED tampil sebagai Direfund, bukan Dibatalkan.
-- Notifikasi resi dikirim saat nomor resi dilengkapi/dikoreksi pada status SHIPPED; refund membalik poin dan melepas kuota voucher.
+- Pembaruan mandiri sebelum Play Store: aplikasi memeriksa rilis terbaru secara diam-diam saat dibuka, mengunduh APK sesuai ABI perangkat tanpa dialog, lalu membuka pemasang Android.
+- Menu Cek Pembaruan di tab Akun untuk memeriksa pembaruan secara manual.
+- Dukungan izin pemasangan APK dan FileProvider untuk memasang APK pembaruan.
+
+Catatan pemasangan:
+- Pengguna versi 1.1.6 memasang 1.1.7 sekali secara manual; setelah itu pembaruan berikutnya berjalan dari dalam aplikasi.
+- Android tetap menampilkan konfirmasi pemasang sistem saat memasang pembaruan.
