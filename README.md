@@ -10,9 +10,9 @@ https://github.com/karyalangitdigital/Yusan-Tekstil-Bandung-Android/releases/lat
 
 | Berkas | Perangkat |
 | --- | --- |
-| `yusan-tekstil-1.1.6+6-arm64-v8a.apk` | HP Android modern (64-bit) — **pilih ini** |
-| `yusan-tekstil-1.1.6+6-armeabi-v7a.apk` | HP Android lama (32-bit) |
-| `yusan-tekstil-1.1.6+6-x86_64.apk` | Emulator Android |
+| `yusan-tekstil-1.1.6-arm64-v8a.apk` | HP Android modern (64-bit) — **pilih ini** |
+| `yusan-tekstil-1.1.6-armeabi-v7a.apk` | HP Android lama (32-bit) |
+| `yusan-tekstil-1.1.6-x86_64.apk` | Emulator Android |
 
 ## Cara pasang
 
