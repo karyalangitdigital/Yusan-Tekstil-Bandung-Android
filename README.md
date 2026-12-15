@@ -25,5 +25,4 @@ kunci yang sama sehingga bisa dipasang di atas versi lama tanpa uninstall.
 
 ## Catatan
 
-- Backend API: `https://api-app.yusantekstilbandung.com/api/v1` (tertanam saat build).
 - Aplikasi memerlukan koneksi internet untuk katalog, akun, dan transaksi.
