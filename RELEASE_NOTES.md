@@ -1,10 +1,9 @@
-Rilis APK Yusan Tekstil Bandung (versi 1.1.7+7).
+Rilis APK Yusan Tekstil Bandung (versi 1.1.8+8).
 
 Perubahan utama:
-- Pembaruan mandiri sebelum Play Store: aplikasi memeriksa rilis terbaru secara diam-diam saat dibuka, mengunduh APK sesuai ABI perangkat tanpa dialog, lalu membuka pemasang Android.
-- Menu Cek Pembaruan di tab Akun untuk memeriksa pembaruan secara manual.
-- Dukungan izin pemasangan APK dan FileProvider untuk memasang APK pembaruan.
+- Popup notifikasi real-time menjadi kapsul melayang di bagian atas layar, di atas semua tab dan halaman, dengan animasi slide + fade dan tanpa mendorong konten ke bawah.
+- Tombol tutup dan ketuk-untuk-membuka rincian tetap tersedia; popup menutup sendiri setelah 5 detik.
 
 Catatan pemasangan:
-- Pengguna versi 1.1.6 memasang 1.1.7 sekali secara manual; setelah itu pembaruan berikutnya berjalan dari dalam aplikasi.
+- Pengguna versi 1.1.7 dapat memperbarui langsung dari dalam aplikasi (Cek Pembaruan atau otomatis saat dibuka).
 - Android tetap menampilkan konfirmasi pemasang sistem saat memasang pembaruan.

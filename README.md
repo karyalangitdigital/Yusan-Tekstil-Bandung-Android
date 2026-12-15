@@ -10,9 +10,9 @@ https://github.com/karyalangitdigital/Yusan-Tekstil-Bandung-Android/releases/lat
 
 | Berkas | Perangkat |
 | --- | --- |
-| `yusan-tekstil-1.1.7-arm64-v8a.apk` | HP Android modern (64-bit) — **pilih ini** |
-| `yusan-tekstil-1.1.7-armeabi-v7a.apk` | HP Android lama (32-bit) |
-| `yusan-tekstil-1.1.7-x86_64.apk` | Emulator Android |
+| `yusan-tekstil-1.1.8-arm64-v8a.apk` | HP Android modern (64-bit) — **pilih ini** |
+| `yusan-tekstil-1.1.8-armeabi-v7a.apk` | HP Android lama (32-bit) |
+| `yusan-tekstil-1.1.8-x86_64.apk` | Emulator Android |
 
 ## Cara pasang
 
@@ -28,8 +28,8 @@ kunci yang sama sehingga bisa dipasang di atas versi lama tanpa uninstall.
 Mulai versi 1.1.7, aplikasi memeriksa rilis terbaru di halaman ini saat
 dibuka, mengunduh APK sesuai perangkat, lalu membuka pemasang Android. Menu
 **Cek Pembaruan** di tab Akun tersedia untuk memeriksa manual. Pengguna versi
-1.1.6 cukup memasang 1.1.7 sekali secara manual; pembaruan setelahnya berjalan
-dari dalam aplikasi.
+1.1.6 cukup memasang 1.1.7 atau lebih baru sekali secara manual; pembaruan
+setelahnya berjalan dari dalam aplikasi.
 
 ## Catatan
 
